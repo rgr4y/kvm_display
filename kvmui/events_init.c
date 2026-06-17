@@ -27,7 +27,7 @@ static void Main_event_handler (lv_event_t *e)
         case LV_DIR_LEFT:
         {
             lv_indev_wait_release(lv_indev_get_act());
-            ui_load_scr_animation(&guider_ui, &guider_ui.Monitor, guider_ui.Monitor_del, &guider_ui.Main_del, setup_scr_Monitor, LV_SCR_LOAD_ANIM_MOVE_LEFT, 100, 100, false, false);
+            ui_load_scr_animation(&guider_ui, &guider_ui.Network, guider_ui.Network_del, &guider_ui.Main_del, setup_scr_Network, LV_SCR_LOAD_ANIM_MOVE_LEFT, 100, 100, false, false);
             break;
         }
         case LV_DIR_RIGHT:
@@ -62,13 +62,13 @@ static void Monitor_event_handler (lv_event_t *e)
         case LV_DIR_RIGHT:
         {
             lv_indev_wait_release(lv_indev_get_act());
-            ui_load_scr_animation(&guider_ui, &guider_ui.Main, guider_ui.Main_del, &guider_ui.Monitor_del, setup_scr_Main, LV_SCR_LOAD_ANIM_MOVE_RIGHT, 100, 100, false, false);
+            ui_load_scr_animation(&guider_ui, &guider_ui.Network, guider_ui.Network_del, &guider_ui.Monitor_del, setup_scr_Network, LV_SCR_LOAD_ANIM_MOVE_RIGHT, 100, 100, false, false);
             break;
         }
         case LV_DIR_LEFT:
         {
             lv_indev_wait_release(lv_indev_get_act());
-            ui_load_scr_animation(&guider_ui, &guider_ui.Network, guider_ui.Network_del, &guider_ui.Monitor_del, setup_scr_Network, LV_SCR_LOAD_ANIM_MOVE_LEFT, 100, 100, false, false);
+            ui_load_scr_animation(&guider_ui, &guider_ui.Version, guider_ui.Version_del, &guider_ui.Monitor_del, setup_scr_Version, LV_SCR_LOAD_ANIM_MOVE_LEFT, 100, 100, false, false);
             break;
         }
         default:
@@ -97,13 +97,13 @@ static void Network_event_handler (lv_event_t *e)
         case LV_DIR_RIGHT:
         {
             lv_indev_wait_release(lv_indev_get_act());
-            ui_load_scr_animation(&guider_ui, &guider_ui.Monitor, guider_ui.Monitor_del, &guider_ui.Network_del, setup_scr_Monitor, LV_SCR_LOAD_ANIM_MOVE_RIGHT, 100, 100, false, false);
+            ui_load_scr_animation(&guider_ui, &guider_ui.Main, guider_ui.Main_del, &guider_ui.Network_del, setup_scr_Main, LV_SCR_LOAD_ANIM_MOVE_RIGHT, 100, 100, false, false);
             break;
         }
         case LV_DIR_LEFT:
         {
             lv_indev_wait_release(lv_indev_get_act());
-            ui_load_scr_animation(&guider_ui, &guider_ui.Version, guider_ui.Version_del, &guider_ui.Network_del, setup_scr_Version, LV_SCR_LOAD_ANIM_MOVE_LEFT, 100, 100, false, false);
+            ui_load_scr_animation(&guider_ui, &guider_ui.Monitor, guider_ui.Monitor_del, &guider_ui.Network_del, setup_scr_Monitor, LV_SCR_LOAD_ANIM_MOVE_LEFT, 100, 100, false, false);
             break;
         }
         default:
@@ -132,7 +132,7 @@ static void Version_event_handler (lv_event_t *e)
         case LV_DIR_RIGHT:
         {
             lv_indev_wait_release(lv_indev_get_act());
-            ui_load_scr_animation(&guider_ui, &guider_ui.Network, guider_ui.Network_del, &guider_ui.Version_del, setup_scr_Network, LV_SCR_LOAD_ANIM_MOVE_RIGHT, 100, 100, false, false);
+            ui_load_scr_animation(&guider_ui, &guider_ui.Monitor, guider_ui.Monitor_del, &guider_ui.Version_del, setup_scr_Monitor, LV_SCR_LOAD_ANIM_MOVE_RIGHT, 100, 100, false, false);
             break;
         }
         case LV_DIR_LEFT:
